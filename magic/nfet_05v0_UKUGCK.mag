@@ -1,0 +1,169 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795690213
+<< error_p >>
+rect -394 3233 -383 3279
+rect -170 3233 -159 3279
+rect 54 3233 65 3279
+rect 278 3233 289 3279
+rect -394 -3279 -383 -3233
+rect -170 -3279 -159 -3233
+rect 54 -3279 65 -3233
+rect 278 -3279 289 -3233
+<< pwell >>
+rect -660 -3456 660 3456
+<< mvnmos >>
+rect -396 -3200 -276 3200
+rect -172 -3200 -52 3200
+rect 52 -3200 172 3200
+rect 276 -3200 396 3200
+<< mvndiff >>
+rect -484 3187 -396 3200
+rect -484 -3187 -471 3187
+rect -425 -3187 -396 3187
+rect -484 -3200 -396 -3187
+rect -276 3187 -172 3200
+rect -276 -3187 -247 3187
+rect -201 -3187 -172 3187
+rect -276 -3200 -172 -3187
+rect -52 3187 52 3200
+rect -52 -3187 -23 3187
+rect 23 -3187 52 3187
+rect -52 -3200 52 -3187
+rect 172 3187 276 3200
+rect 172 -3187 201 3187
+rect 247 -3187 276 3187
+rect 172 -3200 276 -3187
+rect 396 3187 484 3200
+rect 396 -3187 425 3187
+rect 471 -3187 484 3187
+rect 396 -3200 484 -3187
+<< mvndiffc >>
+rect -471 -3187 -425 3187
+rect -247 -3187 -201 3187
+rect -23 -3187 23 3187
+rect 201 -3187 247 3187
+rect 425 -3187 471 3187
+<< mvpsubdiff >>
+rect -628 3411 628 3424
+rect -628 3365 -512 3411
+rect 512 3365 628 3411
+rect -628 3352 628 3365
+rect -628 3308 -556 3352
+rect -628 -3308 -615 3308
+rect -569 -3308 -556 3308
+rect 556 3308 628 3352
+rect -628 -3352 -556 -3308
+rect 556 -3308 569 3308
+rect 615 -3308 628 3308
+rect 556 -3352 628 -3308
+rect -628 -3365 628 -3352
+rect -628 -3411 -512 -3365
+rect 512 -3411 628 -3365
+rect -628 -3424 628 -3411
+<< mvpsubdiffcont >>
+rect -512 3365 512 3411
+rect -615 -3308 -569 3308
+rect 569 -3308 615 3308
+rect -512 -3411 512 -3365
+<< polysilicon >>
+rect -396 3279 -276 3292
+rect -396 3233 -383 3279
+rect -289 3233 -276 3279
+rect -396 3200 -276 3233
+rect -172 3279 -52 3292
+rect -172 3233 -159 3279
+rect -65 3233 -52 3279
+rect -172 3200 -52 3233
+rect 52 3279 172 3292
+rect 52 3233 65 3279
+rect 159 3233 172 3279
+rect 52 3200 172 3233
+rect 276 3279 396 3292
+rect 276 3233 289 3279
+rect 383 3233 396 3279
+rect 276 3200 396 3233
+rect -396 -3233 -276 -3200
+rect -396 -3279 -383 -3233
+rect -289 -3279 -276 -3233
+rect -396 -3292 -276 -3279
+rect -172 -3233 -52 -3200
+rect -172 -3279 -159 -3233
+rect -65 -3279 -52 -3233
+rect -172 -3292 -52 -3279
+rect 52 -3233 172 -3200
+rect 52 -3279 65 -3233
+rect 159 -3279 172 -3233
+rect 52 -3292 172 -3279
+rect 276 -3233 396 -3200
+rect 276 -3279 289 -3233
+rect 383 -3279 396 -3233
+rect 276 -3292 396 -3279
+<< polycontact >>
+rect -383 3233 -289 3279
+rect -159 3233 -65 3279
+rect 65 3233 159 3279
+rect 289 3233 383 3279
+rect -383 -3279 -289 -3233
+rect -159 -3279 -65 -3233
+rect 65 -3279 159 -3233
+rect 289 -3279 383 -3233
+<< metal1 >>
+rect -615 3365 -512 3411
+rect 512 3365 615 3411
+rect -615 3308 -569 3365
+rect 569 3308 615 3365
+rect -394 3233 -383 3279
+rect -289 3233 -278 3279
+rect -170 3233 -159 3279
+rect -65 3233 -54 3279
+rect 54 3233 65 3279
+rect 159 3233 170 3279
+rect 278 3233 289 3279
+rect 383 3233 394 3279
+rect -471 3187 -425 3198
+rect -471 -3198 -425 -3187
+rect -247 3187 -201 3198
+rect -247 -3198 -201 -3187
+rect -23 3187 23 3198
+rect -23 -3198 23 -3187
+rect 201 3187 247 3198
+rect 201 -3198 247 -3187
+rect 425 3187 471 3198
+rect 425 -3198 471 -3187
+rect -394 -3279 -383 -3233
+rect -289 -3279 -278 -3233
+rect -170 -3279 -159 -3233
+rect -65 -3279 -54 -3233
+rect 54 -3279 65 -3233
+rect 159 -3279 170 -3233
+rect 278 -3279 289 -3233
+rect 383 -3279 394 -3233
+rect -615 -3365 -569 -3308
+rect 569 -3365 615 -3308
+rect -615 -3411 -512 -3365
+rect 512 -3411 615 -3365
+<< labels >>
+rlabel mvndiffc -448 0 -448 0 0 D0
+port 9 nsew
+rlabel polycontact -336 3256 -336 3256 0 G0
+port 10 nsew
+rlabel mvndiffc -224 0 -224 0 0 S1
+port 11 nsew
+rlabel polycontact -112 3256 -112 3256 0 G1
+port 12 nsew
+rlabel mvndiffc 0 0 0 0 0 D2
+port 13 nsew
+rlabel polycontact 112 3256 112 3256 0 G2
+port 14 nsew
+rlabel mvndiffc 224 0 224 0 0 S3
+port 15 nsew
+rlabel polycontact 336 3256 336 3256 0 G3
+port 16 nsew
+<< properties >>
+string FIXED_BBOX -592 -3388 592 3388
+string gencell nfet_05v0
+string library gf180mcu
+string parameters w 32.0 l 0.6 m 1 nf 4 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.6 wmin 0.3 class mosfet full_metal 1 viasrc 0 viadrn 0 viagate 0 viagb 0 viagr 0 viagl 0 viagt 0 doports 1 compatible {nfet_03v3 nfet_05v0 nfet_06v0 nfet_06v0_nvt}
+<< end >>

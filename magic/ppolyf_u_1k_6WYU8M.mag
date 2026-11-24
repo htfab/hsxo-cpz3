@@ -1,0 +1,73 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795791331
+<< pwell >>
+rect -1876 -6289 1876 6289
+<< psubdiff >>
+rect -1852 6193 1852 6265
+rect -1852 6149 -1780 6193
+rect -1852 -6149 -1839 6149
+rect -1793 -6149 -1780 6149
+rect 1780 6149 1852 6193
+rect -1852 -6193 -1780 -6149
+rect 1780 -6149 1793 6149
+rect 1839 -6149 1852 6149
+rect 1780 -6193 1852 -6149
+rect -1852 -6265 1852 -6193
+<< psubdiffcont >>
+rect -1839 -6149 -1793 6149
+rect 1793 -6149 1839 6149
+<< polysilicon >>
+rect -1640 -5994 -1440 -5931
+rect -1640 -6040 -1627 -5994
+rect -1453 -6040 -1440 -5994
+rect -1640 -6053 -1440 -6040
+rect 1440 -5994 1640 -5931
+rect 1440 -6040 1453 -5994
+rect 1627 -6040 1640 -5994
+rect 1440 -6053 1640 -6040
+<< polycontact >>
+rect -1627 -6040 -1453 -5994
+rect 1453 -6040 1627 -5994
+<< nhighres >>
+rect -1640 5853 -1160 6053
+rect -1640 -5931 -1440 5853
+rect -1360 -5641 -1160 5853
+rect -1080 5853 -600 6053
+rect -1080 -5641 -880 5853
+rect -1360 -5841 -880 -5641
+rect -800 -5853 -600 5853
+rect -520 5853 -40 6053
+rect -520 -5853 -320 5853
+rect -800 -6053 -320 -5853
+rect -240 -5853 -40 5853
+rect 40 5853 520 6053
+rect 40 -5853 240 5853
+rect -240 -6053 240 -5853
+rect 320 -5853 520 5853
+rect 600 5853 1080 6053
+rect 600 -5853 800 5853
+rect 880 -5641 1080 5853
+rect 1160 5853 1640 6053
+rect 1160 -5641 1360 5853
+rect 880 -5841 1360 -5641
+rect 320 -6053 800 -5853
+rect 1440 -5931 1640 5853
+<< metal1 >>
+rect -1839 6206 1839 6252
+rect -1839 6149 -1793 6206
+rect 1793 6149 1839 6206
+rect -1638 -6040 -1627 -5994
+rect -1453 -6040 -1442 -5994
+rect 1442 -6040 1453 -5994
+rect 1627 -6040 1638 -5994
+rect -1839 -6206 -1793 -6149
+rect 1793 -6206 1839 -6149
+rect -1839 -6252 1839 -6206
+<< properties >>
+string FIXED_BBOX -1816 -6229 1816 6229
+string gencell ppolyf_u_1k
+string library gf180mcu
+string parameters w 1.0 l 59.7 m 1 nx 12 wmin 1.000 lmin 1.000 class resistor rho 1000 val 753.786k dummy 0 dw 0.0296 term 0.0 sterm 0.0 caplen 0.4 snake 1 glc 1 grc 1 gtc 0 gbc 0 roverlap 0 endcov 100 full_metal 1 guard 1 guard_type pwell compatible {ppolyf_u_1k ppolyf_u_1k_6p0}
+<< end >>
