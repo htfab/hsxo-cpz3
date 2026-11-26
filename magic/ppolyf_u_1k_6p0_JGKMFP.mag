@@ -1,0 +1,53 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795690956
+<< pwell >>
+rect -484 -2207 484 2207
+<< mvpsubdiff >>
+rect -452 2103 452 2175
+rect -452 2059 -380 2103
+rect -452 -2059 -439 2059
+rect -393 -2059 -380 2059
+rect 380 2059 452 2103
+rect -452 -2103 -380 -2059
+rect 380 -2059 393 2059
+rect 439 -2059 452 2059
+rect 380 -2103 452 -2059
+rect -452 -2175 452 -2103
+<< mvpsubdiffcont >>
+rect -439 -2059 -393 2059
+rect 393 -2059 439 2059
+<< polysilicon >>
+rect -240 -1904 -40 -1841
+rect -240 -1950 -227 -1904
+rect -53 -1950 -40 -1904
+rect -240 -1963 -40 -1950
+rect 40 -1904 240 -1841
+rect 40 -1950 53 -1904
+rect 227 -1950 240 -1904
+rect 40 -1963 240 -1950
+<< polycontact >>
+rect -227 -1950 -53 -1904
+rect 53 -1950 227 -1904
+<< mvnhighres >>
+rect -240 1763 240 1963
+rect -240 -1841 -40 1763
+rect 40 -1841 240 1763
+<< metal1 >>
+rect -439 2116 439 2162
+rect -439 2059 -393 2116
+rect 393 2059 439 2116
+rect -238 -1950 -227 -1904
+rect -53 -1950 -42 -1904
+rect 42 -1950 53 -1904
+rect 227 -1950 238 -1904
+rect -439 -2116 -393 -2059
+rect 393 -2116 439 -2059
+rect -439 -2162 439 -2116
+<< properties >>
+string FIXED_BBOX -416 -2139 416 2139
+string gencell ppolyf_u_1k_6p0
+string library gf180mcu
+string parameters w 1.0 l 18.8 m 1 nx 2 wmin 1.000 lmin 1.000 class resistor rho 1000 val 40.159k dummy 0 dw 0.0296 term 0.0 sterm 0.0 caplen 0.4 snake 1 glc 1 grc 1 gtc 0 gbc 0 roverlap 0 endcov 100 full_metal 1 guard 1 guard_type pwell compatible {ppolyf_u_1k ppolyf_u_1k_6p0}
+<< end >>
