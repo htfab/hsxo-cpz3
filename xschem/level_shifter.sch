@@ -99,8 +99,8 @@ C {devices/opin.sym} 400 -420 0 0 {name=p16 lab=LO_B}
 C {devices/opin.sym} 400 -390 0 0 {name=p17 lab=HI}
 C {devices/opin.sym} 400 -360 0 0 {name=p18 lab=HI_B}
 C {gf180mcu_fd_pr/pfet_05v0.sym} 670 -230 0 0 {name=M3
-L=1u
-W=0.30u
+L=0.50u
+W=1u
 nf=1
 mult=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -155,8 +155,8 @@ model=nfet_03v3
 spiceprefix=X
 }
 C {gf180mcu_fd_pr/pfet_05v0.sym} 500 -230 0 1 {name=M5
-L=1u
-W=0.30u
+L=0.50u
+W=1u
 nf=1
 mult=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"

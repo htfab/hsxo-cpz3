@@ -69,8 +69,8 @@ N 420 -390 420 -360 {lab=#net2}
 N 370 -340 420 -340 {lab=AVDD}
 N 370 -380 370 -340 {lab=AVDD}
 N 310 -340 370 -340 {lab=AVDD}
-C {level_shifter_xd.sym} 370 -700 0 0 {name=x3}
-C {level_shifter_xd.sym} 860 -700 0 0 {name=x4}
+C {level_shifter.sym} 370 -700 0 0 {name=x3}
+C {level_shifter.sym} 860 -700 0 0 {name=x4}
 C {devices/lab_pin.sym} 220 -700 0 0 {name=p4 sig_type=std_logic lab=ENA}
 C {devices/lab_pin.sym} 520 -730 0 1 {name=p5 sig_type=std_logic lab=ENA_B}
 C {devices/lab_pin.sym} 520 -700 0 1 {name=p6 sig_type=std_logic lab=ENA_H}
