@@ -1,0 +1,281 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795810979
+<< error_p >>
+rect -762 833 -751 879
+rect -558 833 -547 879
+rect -354 833 -343 879
+rect -150 833 -139 879
+rect 54 833 65 879
+rect 258 833 269 879
+rect 462 833 473 879
+rect 666 833 677 879
+rect -762 -879 -751 -833
+rect -558 -879 -547 -833
+rect -354 -879 -343 -833
+rect -150 -879 -139 -833
+rect 54 -879 65 -833
+rect 258 -879 269 -833
+rect 462 -879 473 -833
+rect 666 -879 677 -833
+<< nwell >>
+rect -1028 -1056 1028 1056
+<< mvpmos >>
+rect -764 -800 -664 800
+rect -560 -800 -460 800
+rect -356 -800 -256 800
+rect -152 -800 -52 800
+rect 52 -800 152 800
+rect 256 -800 356 800
+rect 460 -800 560 800
+rect 664 -800 764 800
+<< mvpdiff >>
+rect -852 787 -764 800
+rect -852 -787 -839 787
+rect -793 -787 -764 787
+rect -852 -800 -764 -787
+rect -664 787 -560 800
+rect -664 -787 -635 787
+rect -589 -787 -560 787
+rect -664 -800 -560 -787
+rect -460 787 -356 800
+rect -460 -787 -431 787
+rect -385 -787 -356 787
+rect -460 -800 -356 -787
+rect -256 787 -152 800
+rect -256 -787 -227 787
+rect -181 -787 -152 787
+rect -256 -800 -152 -787
+rect -52 787 52 800
+rect -52 -787 -23 787
+rect 23 -787 52 787
+rect -52 -800 52 -787
+rect 152 787 256 800
+rect 152 -787 181 787
+rect 227 -787 256 787
+rect 152 -800 256 -787
+rect 356 787 460 800
+rect 356 -787 385 787
+rect 431 -787 460 787
+rect 356 -800 460 -787
+rect 560 787 664 800
+rect 560 -787 589 787
+rect 635 -787 664 787
+rect 560 -800 664 -787
+rect 764 787 852 800
+rect 764 -787 793 787
+rect 839 -787 852 787
+rect 764 -800 852 -787
+<< mvpdiffc >>
+rect -839 -787 -793 787
+rect -635 -787 -589 787
+rect -431 -787 -385 787
+rect -227 -787 -181 787
+rect -23 -787 23 787
+rect 181 -787 227 787
+rect 385 -787 431 787
+rect 589 -787 635 787
+rect 793 -787 839 787
+<< mvnsubdiff >>
+rect -996 1011 996 1024
+rect -996 965 -880 1011
+rect 880 965 996 1011
+rect -996 952 996 965
+rect -996 908 -924 952
+rect -996 -908 -983 908
+rect -937 -908 -924 908
+rect 924 908 996 952
+rect -996 -952 -924 -908
+rect 924 -908 937 908
+rect 983 -908 996 908
+rect 924 -952 996 -908
+rect -996 -965 996 -952
+rect -996 -1011 -880 -965
+rect 880 -1011 996 -965
+rect -996 -1024 996 -1011
+<< mvnsubdiffcont >>
+rect -880 965 880 1011
+rect -983 -908 -937 908
+rect 937 -908 983 908
+rect -880 -1011 880 -965
+<< polysilicon >>
+rect -764 879 -664 892
+rect -764 833 -751 879
+rect -677 833 -664 879
+rect -764 800 -664 833
+rect -560 879 -460 892
+rect -560 833 -547 879
+rect -473 833 -460 879
+rect -560 800 -460 833
+rect -356 879 -256 892
+rect -356 833 -343 879
+rect -269 833 -256 879
+rect -356 800 -256 833
+rect -152 879 -52 892
+rect -152 833 -139 879
+rect -65 833 -52 879
+rect -152 800 -52 833
+rect 52 879 152 892
+rect 52 833 65 879
+rect 139 833 152 879
+rect 52 800 152 833
+rect 256 879 356 892
+rect 256 833 269 879
+rect 343 833 356 879
+rect 256 800 356 833
+rect 460 879 560 892
+rect 460 833 473 879
+rect 547 833 560 879
+rect 460 800 560 833
+rect 664 879 764 892
+rect 664 833 677 879
+rect 751 833 764 879
+rect 664 800 764 833
+rect -764 -833 -664 -800
+rect -764 -879 -751 -833
+rect -677 -879 -664 -833
+rect -764 -892 -664 -879
+rect -560 -833 -460 -800
+rect -560 -879 -547 -833
+rect -473 -879 -460 -833
+rect -560 -892 -460 -879
+rect -356 -833 -256 -800
+rect -356 -879 -343 -833
+rect -269 -879 -256 -833
+rect -356 -892 -256 -879
+rect -152 -833 -52 -800
+rect -152 -879 -139 -833
+rect -65 -879 -52 -833
+rect -152 -892 -52 -879
+rect 52 -833 152 -800
+rect 52 -879 65 -833
+rect 139 -879 152 -833
+rect 52 -892 152 -879
+rect 256 -833 356 -800
+rect 256 -879 269 -833
+rect 343 -879 356 -833
+rect 256 -892 356 -879
+rect 460 -833 560 -800
+rect 460 -879 473 -833
+rect 547 -879 560 -833
+rect 460 -892 560 -879
+rect 664 -833 764 -800
+rect 664 -879 677 -833
+rect 751 -879 764 -833
+rect 664 -892 764 -879
+<< polycontact >>
+rect -751 833 -677 879
+rect -547 833 -473 879
+rect -343 833 -269 879
+rect -139 833 -65 879
+rect 65 833 139 879
+rect 269 833 343 879
+rect 473 833 547 879
+rect 677 833 751 879
+rect -751 -879 -677 -833
+rect -547 -879 -473 -833
+rect -343 -879 -269 -833
+rect -139 -879 -65 -833
+rect 65 -879 139 -833
+rect 269 -879 343 -833
+rect 473 -879 547 -833
+rect 677 -879 751 -833
+<< metal1 >>
+rect -983 965 -880 1011
+rect 880 965 983 1011
+rect -983 908 -937 965
+rect 937 908 983 965
+rect -762 833 -751 879
+rect -677 833 -666 879
+rect -558 833 -547 879
+rect -473 833 -462 879
+rect -354 833 -343 879
+rect -269 833 -258 879
+rect -150 833 -139 879
+rect -65 833 -54 879
+rect 54 833 65 879
+rect 139 833 150 879
+rect 258 833 269 879
+rect 343 833 354 879
+rect 462 833 473 879
+rect 547 833 558 879
+rect 666 833 677 879
+rect 751 833 762 879
+rect -839 787 -793 798
+rect -839 -798 -793 -787
+rect -635 787 -589 798
+rect -635 -798 -589 -787
+rect -431 787 -385 798
+rect -431 -798 -385 -787
+rect -227 787 -181 798
+rect -227 -798 -181 -787
+rect -23 787 23 798
+rect -23 -798 23 -787
+rect 181 787 227 798
+rect 181 -798 227 -787
+rect 385 787 431 798
+rect 385 -798 431 -787
+rect 589 787 635 798
+rect 589 -798 635 -787
+rect 793 787 839 798
+rect 793 -798 839 -787
+rect -762 -879 -751 -833
+rect -677 -879 -666 -833
+rect -558 -879 -547 -833
+rect -473 -879 -462 -833
+rect -354 -879 -343 -833
+rect -269 -879 -258 -833
+rect -150 -879 -139 -833
+rect -65 -879 -54 -833
+rect 54 -879 65 -833
+rect 139 -879 150 -833
+rect 258 -879 269 -833
+rect 343 -879 354 -833
+rect 462 -879 473 -833
+rect 547 -879 558 -833
+rect 666 -879 677 -833
+rect 751 -879 762 -833
+rect -983 -965 -937 -908
+rect 937 -965 983 -908
+rect -983 -1011 -880 -965
+rect 880 -1011 983 -965
+<< labels >>
+rlabel mvpdiffc -816 0 -816 0 0 D0
+port 49 nsew
+rlabel polycontact -714 856 -714 856 0 G0
+port 50 nsew
+rlabel mvpdiffc -612 0 -612 0 0 S1
+port 51 nsew
+rlabel polycontact -510 856 -510 856 0 G1
+port 52 nsew
+rlabel mvpdiffc -408 0 -408 0 0 D2
+port 53 nsew
+rlabel polycontact -306 856 -306 856 0 G2
+port 54 nsew
+rlabel mvpdiffc -204 0 -204 0 0 S3
+port 55 nsew
+rlabel polycontact -102 856 -102 856 0 G3
+port 56 nsew
+rlabel mvpdiffc 0 0 0 0 0 D4
+port 57 nsew
+rlabel polycontact 102 856 102 856 0 G4
+port 58 nsew
+rlabel mvpdiffc 204 0 204 0 0 S5
+port 59 nsew
+rlabel polycontact 306 856 306 856 0 G5
+port 60 nsew
+rlabel mvpdiffc 408 0 408 0 0 D6
+port 61 nsew
+rlabel polycontact 510 856 510 856 0 G6
+port 62 nsew
+rlabel mvpdiffc 612 0 612 0 0 S7
+port 63 nsew
+rlabel polycontact 714 856 714 856 0 G7
+port 64 nsew
+<< properties >>
+string FIXED_BBOX -960 -988 960 988
+string gencell pfet_05v0
+string library gf180mcu
+string parameters w 8.0 l 0.5 m 1 nf 8 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.5 wmin 0.3 class mosfet full_metal 1 viasrc 0 viadrn 0 viagate 0 viagb 0 viagr 0 viagl 0 viagt 0 doports 1 compatible {pfet_03v3 pfet_05v0 pfet_06v0}
+<< end >>

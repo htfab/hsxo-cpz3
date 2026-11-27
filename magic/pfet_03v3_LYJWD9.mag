@@ -1,0 +1,169 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795821010
+<< error_p >>
+rect -334 481 -323 527
+rect -140 481 -129 527
+rect 54 481 65 527
+rect 248 481 259 527
+rect -334 -463 -323 -417
+rect -140 -463 -129 -417
+rect 54 -463 65 -417
+rect 248 -463 259 -417
+<< nwell >>
+rect -586 -610 586 674
+<< pmos >>
+rect -336 -368 -246 432
+rect -142 -368 -52 432
+rect 52 -368 142 432
+rect 246 -368 336 432
+<< pdiff >>
+rect -424 419 -336 432
+rect -424 -355 -411 419
+rect -365 -355 -336 419
+rect -424 -368 -336 -355
+rect -246 419 -142 432
+rect -246 -355 -217 419
+rect -171 -355 -142 419
+rect -246 -368 -142 -355
+rect -52 419 52 432
+rect -52 -355 -23 419
+rect 23 -355 52 419
+rect -52 -368 52 -355
+rect 142 419 246 432
+rect 142 -355 171 419
+rect 217 -355 246 419
+rect 142 -368 246 -355
+rect 336 419 424 432
+rect 336 -355 365 419
+rect 411 -355 424 419
+rect 336 -368 424 -355
+<< pdiffc >>
+rect -411 -355 -365 419
+rect -217 -355 -171 419
+rect -23 -355 23 419
+rect 171 -355 217 419
+rect 365 -355 411 419
+<< nsubdiff >>
+rect -562 637 562 650
+rect -562 591 -446 637
+rect 446 591 562 637
+rect -562 578 562 591
+rect -562 534 -490 578
+rect -562 -470 -549 534
+rect -503 -470 -490 534
+rect 490 534 562 578
+rect -562 -514 -490 -470
+rect 490 -470 503 534
+rect 549 -470 562 534
+rect 490 -514 562 -470
+rect -562 -527 562 -514
+rect -562 -573 -446 -527
+rect 446 -573 562 -527
+rect -562 -586 562 -573
+<< nsubdiffcont >>
+rect -446 591 446 637
+rect -549 -470 -503 534
+rect 503 -470 549 534
+rect -446 -573 446 -527
+<< polysilicon >>
+rect -336 527 -246 540
+rect -336 481 -323 527
+rect -259 481 -246 527
+rect -336 432 -246 481
+rect -142 527 -52 540
+rect -142 481 -129 527
+rect -65 481 -52 527
+rect -142 432 -52 481
+rect 52 527 142 540
+rect 52 481 65 527
+rect 129 481 142 527
+rect 52 432 142 481
+rect 246 527 336 540
+rect 246 481 259 527
+rect 323 481 336 527
+rect 246 432 336 481
+rect -336 -417 -246 -368
+rect -336 -463 -323 -417
+rect -259 -463 -246 -417
+rect -336 -476 -246 -463
+rect -142 -417 -52 -368
+rect -142 -463 -129 -417
+rect -65 -463 -52 -417
+rect -142 -476 -52 -463
+rect 52 -417 142 -368
+rect 52 -463 65 -417
+rect 129 -463 142 -417
+rect 52 -476 142 -463
+rect 246 -417 336 -368
+rect 246 -463 259 -417
+rect 323 -463 336 -417
+rect 246 -476 336 -463
+<< polycontact >>
+rect -323 481 -259 527
+rect -129 481 -65 527
+rect 65 481 129 527
+rect 259 481 323 527
+rect -323 -463 -259 -417
+rect -129 -463 -65 -417
+rect 65 -463 129 -417
+rect 259 -463 323 -417
+<< metal1 >>
+rect -549 591 -446 637
+rect 446 591 549 637
+rect -549 534 -503 591
+rect 503 534 549 591
+rect -334 481 -323 527
+rect -259 481 -248 527
+rect -140 481 -129 527
+rect -65 481 -54 527
+rect 54 481 65 527
+rect 129 481 140 527
+rect 248 481 259 527
+rect 323 481 334 527
+rect -411 419 -365 430
+rect -411 -366 -365 -355
+rect -217 419 -171 430
+rect -217 -366 -171 -355
+rect -23 419 23 430
+rect -23 -366 23 -355
+rect 171 419 217 430
+rect 171 -366 217 -355
+rect 365 419 411 430
+rect 365 -366 411 -355
+rect -334 -463 -323 -417
+rect -259 -463 -248 -417
+rect -140 -463 -129 -417
+rect -65 -463 -54 -417
+rect 54 -463 65 -417
+rect 129 -463 140 -417
+rect 248 -463 259 -417
+rect 323 -463 334 -417
+rect -549 -527 -503 -470
+rect 503 -527 549 -470
+rect -549 -573 -446 -527
+rect 446 -573 549 -527
+<< labels >>
+rlabel pdiffc -388 32 -388 32 0 D0
+port 1 nsew
+rlabel pdiffc -194 32 -194 32 0 S1
+port 3 nsew
+rlabel pdiffc 0 32 0 32 0 D2
+port 5 nsew
+rlabel pdiffc 194 32 194 32 0 S3
+port 7 nsew
+rlabel polycontact -291 504 -291 504 0 G0
+port 2 nsew
+rlabel polycontact -97 504 -97 504 0 G1
+port 4 nsew
+rlabel polycontact 97 504 97 504 0 G2
+port 6 nsew
+rlabel polycontact 291 504 291 504 0 G3
+port 8 nsew
+<< properties >>
+string FIXED_BBOX -526 -550 526 550
+string gencell pfet_03v3
+string library gf180mcu
+string parameters w 4.0 l 0.45 m 1 nf 4 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.28 wmin 0.22 class mosfet full_metal 1 viasrc 0 viadrn 0 viagate 0 viagb 0 viagr 0 viagl 0 viagt 0 doports 1 compatible {pfet_03v3 pfet_05v0 pfet_06v0}
+<< end >>
