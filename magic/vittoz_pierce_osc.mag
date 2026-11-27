@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1795719009
+timestamp 1795795996
 << deepnwell >>
 rect -500 -500 12060 14332
 rect 12560 -500 14880 14332
@@ -1857,6 +1857,30 @@ rect 11109 223 11363 291
 rect 11109 171 11189 223
 rect 11283 171 11363 223
 rect 11109 91 11363 171
+use cap_mim_2p0fF_B77ELW  C1
+timestamp 1795788843
+transform 1 0 1151 0 1 22344
+box -740 -620 740 620
+use cap_mim_2p0fF_XLMXKY  C2
+timestamp 1795795996
+transform 1 0 5554 0 1 28589
+box -1740 -10080 1740 10080
+use cap_mim_2p0fF_XLMXKY  C3
+timestamp 1795795996
+transform 1 0 10206 0 1 28854
+box -1740 -10080 1740 10080
+use cap_mim_2p0fF_XLMXKY  C4
+timestamp 1795795996
+transform 1 0 14933 0 1 29005
+box -1740 -10080 1740 10080
+use cap_mim_2p0fF_XLMXKY  C5
+timestamp 1795795996
+transform 1 0 19509 0 1 28778
+box -1740 -10080 1740 10080
+use cap_mim_2p0fF_B77ELW  C6
+timestamp 1795788843
+transform 1 0 24522 0 1 21133
+box -740 -620 740 620
 use pfet_05v0_HN4Z5F  M1
 timestamp 1795711203
 transform 1 0 4772 0 1 10376

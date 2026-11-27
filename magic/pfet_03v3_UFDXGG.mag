@@ -1,0 +1,87 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795794190
+<< error_p >>
+rect -43 193 -32 239
+rect -43 -167 -32 -121
+<< nwell >>
+rect -295 -310 295 382
+<< pmos >>
+rect -45 -64 45 136
+<< pdiff >>
+rect -133 123 -45 136
+rect -133 -51 -120 123
+rect -74 -51 -45 123
+rect -133 -64 -45 -51
+rect 45 123 133 136
+rect 45 -51 74 123
+rect 120 -51 133 123
+rect 45 -64 133 -51
+<< pdiffc >>
+rect -120 -51 -74 123
+rect 74 -51 120 123
+<< nsubdiff >>
+rect -271 345 271 358
+rect -271 299 -155 345
+rect 155 299 271 345
+rect -271 286 271 299
+rect -271 242 -199 286
+rect -271 -170 -258 242
+rect -212 -170 -199 242
+rect 199 242 271 286
+rect -271 -214 -199 -170
+rect 199 -170 212 242
+rect 258 -170 271 242
+rect 199 -214 271 -170
+rect -271 -227 271 -214
+rect -271 -273 -155 -227
+rect 155 -273 271 -227
+rect -271 -286 271 -273
+<< nsubdiffcont >>
+rect -155 299 155 345
+rect -258 -170 -212 242
+rect 212 -170 258 242
+rect -155 -273 155 -227
+<< polysilicon >>
+rect -45 239 45 252
+rect -45 193 -32 239
+rect 32 193 45 239
+rect -45 136 45 193
+rect -45 -121 45 -64
+rect -45 -167 -32 -121
+rect 32 -167 45 -121
+rect -45 -180 45 -167
+<< polycontact >>
+rect -32 193 32 239
+rect -32 -167 32 -121
+<< metal1 >>
+rect -258 299 -155 345
+rect 155 299 258 345
+rect -258 242 -212 299
+rect 212 242 258 299
+rect -43 193 -32 239
+rect 32 193 43 239
+rect -120 123 -74 134
+rect -120 -62 -74 -51
+rect 74 123 120 134
+rect 74 -62 120 -51
+rect -43 -167 -32 -121
+rect 32 -167 43 -121
+rect -258 -227 -212 -170
+rect 212 -227 258 -170
+rect -258 -273 -155 -227
+rect 155 -273 258 -227
+<< labels >>
+rlabel pdiffc 97 36 97 36 0 S
+port 8 nsew
+rlabel pdiffc -97 36 -97 36 0 D
+port 7 nsew
+rlabel polycontact 0 216 0 216 0 G
+port 9 nsew
+<< properties >>
+string FIXED_BBOX -235 -250 235 250
+string gencell pfet_03v3
+string library gf180mcu
+string parameters w 1.0 l 0.45 m 1 nf 1 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.28 wmin 0.22 class mosfet full_metal 1 viasrc 0 viadrn 0 viagate 0 viagb 0 viagr 0 viagl 0 viagt 0 doports 1 compatible {pfet_03v3 pfet_05v0 pfet_06v0}
+<< end >>
