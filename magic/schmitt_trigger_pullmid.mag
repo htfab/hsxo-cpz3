@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1795795996
+timestamp 1795824234
 << deepnwell >>
 rect -500 -500 5772 13078
 << nwell >>
@@ -37,8 +37,6 @@ rect -556 -659 5828 -613
 rect -659 13191 -556 13237
 rect 5828 13191 5931 13237
 rect -659 13134 -613 13191
-rect -4000 0 -3800 200
-rect -4000 -400 -3800 -200
 rect 5885 13134 5931 13191
 rect 3996 7696 4196 7896
 rect 4836 7696 5036 7896
@@ -97,12 +95,10 @@ rect 3996 4682 4196 4882
 rect 4836 4682 5036 4882
 rect 236 236 436 436
 rect 3316 236 3516 436
-rect -4000 -800 -3800 -600
 rect -659 -613 -613 -556
 rect 5885 -613 5931 -556
 rect -659 -659 -556 -613
 rect 5828 -659 5931 -613
-rect -4000 -1200 -3800 -1000
 << via1 >>
 rect 3900 7124 3952 7188
 rect 4260 7124 4312 7188
@@ -167,8 +163,8 @@ rect 4251 5375 4260 5439
 rect 4312 5375 4351 5439
 rect 4251 5357 4351 5375
 use cap_mim_2p0fF_XLMXKY  C1
-timestamp 1795795996
-transform 1 0 9219 0 1 11560
+timestamp 1795822209
+transform 1 0 4260 0 1 6961
 box -1740 -10080 1740 10080
 use pfet_03v3_UFDXGG  M1
 timestamp 1795794190
@@ -206,13 +202,4 @@ use ppolyf_u_1k_6WYU8M  XR3
 timestamp 1795791331
 transform 1 0 1876 0 1 6289
 box -1876 -6289 1876 6289
-<< labels >>
-flabel metal1 -4000 -1200 -3800 -1000 0 FreeSans 1600 0 0 0 DVSS
-port 3 nsew
-flabel metal1 -4000 -800 -3800 -600 0 FreeSans 1600 0 0 0 DOUT
-port 2 nsew
-flabel metal1 -4000 -400 -3800 -200 0 FreeSans 1600 0 0 0 AIN
-port 1 nsew
-flabel metal1 -4000 0 -3800 200 0 FreeSans 1600 0 0 0 SG_DVDD
-port 0 nsew
 << end >>

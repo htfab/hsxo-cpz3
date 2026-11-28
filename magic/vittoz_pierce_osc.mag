@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1795818303
+timestamp 1795824296
 << deepnwell >>
 rect -500 -500 12060 14332
 rect 12560 -500 14880 14332
@@ -59,13 +59,6 @@ rect 12504 -659 14936 -613
 rect -659 14445 -556 14491
 rect 12116 14445 12219 14491
 rect -659 14388 -613 14445
-rect -2200 2400 -2000 2600
-rect -2200 2000 -2000 2200
-rect -2200 1600 -2000 1800
-rect -2200 1200 -2000 1400
-rect -2200 800 -2000 1000
-rect -2200 400 -2000 600
-rect -2200 0 -2000 200
 rect 12173 14388 12219 14445
 rect 1241 13661 1359 13673
 rect 1241 13609 1253 13661
@@ -1859,27 +1852,27 @@ rect 11283 171 11363 223
 rect 11109 91 11363 171
 use cap_mim_2p0fF_B77ELW  C1
 timestamp 1795788843
-transform 1 0 1151 0 1 22344
+transform 1 0 -2815 0 1 -652
 box -740 -620 740 620
 use cap_mim_2p0fF_XLMXKY  C2
-timestamp 1795818303
-transform 1 0 5554 0 1 28589
+timestamp 1795822209
+transform 1 0 140 0 1 7588
 box -1740 -10080 1740 10080
 use cap_mim_2p0fF_XLMXKY  C3
-timestamp 1795818303
-transform 1 0 10206 0 1 28854
+timestamp 1795822209
+transform 1 0 4140 0 1 7588
 box -1740 -10080 1740 10080
 use cap_mim_2p0fF_XLMXKY  C4
-timestamp 1795818303
-transform 1 0 14933 0 1 29005
+timestamp 1795822209
+transform 1 0 8140 0 1 7588
 box -1740 -10080 1740 10080
 use cap_mim_2p0fF_XLMXKY  C5
-timestamp 1795818303
-transform 1 0 19509 0 1 28778
+timestamp 1795822209
+transform 1 0 12140 0 1 7588
 box -1740 -10080 1740 10080
 use cap_mim_2p0fF_B77ELW  C6
 timestamp 1795788843
-transform 1 0 24522 0 1 21133
+transform 1 0 -2815 0 1 1048
 box -740 -620 740 620
 use pfet_05v0_HN4Z5F  M1
 timestamp 1795711203
@@ -1929,19 +1922,4 @@ use ppolyf_u_1k_6p0_5XEFTF  XR2
 timestamp 1795690956
 transform 1 0 484 0 1 7957
 box -484 -1037 484 1037
-<< labels >>
-flabel metal1 -2200 0 -2000 200 0 FreeSans 1600 0 0 0 AVSS
-port 6 nsew
-flabel metal1 -2200 400 -2000 600 0 FreeSans 1600 0 0 0 AOUT
-port 5 nsew
-flabel metal1 -2200 800 -2000 1000 0 FreeSans 1600 0 0 0 EG_IBIAS
-port 4 nsew
-flabel metal1 -2200 1200 -2000 1400 0 FreeSans 1600 0 0 0 XIN
-port 3 nsew
-flabel metal1 -2200 1600 -2000 1800 0 FreeSans 1600 0 0 0 EG_AVDD
-port 2 nsew
-flabel metal1 -2200 2000 -2000 2200 0 FreeSans 1600 0 0 0 SG_AVDD
-port 1 nsew
-flabel metal1 -2200 2400 -2000 2600 0 FreeSans 1600 0 0 0 XOUT
-port 0 nsew
 << end >>
