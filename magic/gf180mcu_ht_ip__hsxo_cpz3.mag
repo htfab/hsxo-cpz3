@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796044879
+timestamp 1796052786
 use cap_mim_2p0fF_XLMXKY  C1
 timestamp 1795822209
 transform 1 0 27595 0 1 8260
@@ -15,7 +15,7 @@ timestamp 1795824234
 transform 1 0 27335 0 1 1299
 box -672 -3119 6000 17041
 use vittoz_pierce_osc  vittoz_pierce_osc_0
-timestamp 1796044879
+timestamp 1796052786
 transform 1 0 11455 0 1 672
 box -1600 -4062 15052 18078
 << end >>

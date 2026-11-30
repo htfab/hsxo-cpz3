@@ -175,16 +175,16 @@ C {devices/lab_pin.sym} 1110 -680 0 1 {name=p24 sig_type=std_logic lab=SG_AVDD}
 C {devices/lab_pin.sym} 1110 -580 0 1 {name=p25 sig_type=std_logic lab=AVSS}
 C {devices/ammeter.sym} 1000 -230 0 0 {name=Vmeas1 savecurrent=true
 }
-C {gf180mcu_fd_pr/ppolyf_u_1k.sym} 550 -290 0 0 {name=R1
+C {gf180mcu_fd_pr/ppolyf_u_1k_6p0.sym} 550 -290 0 0 {name=R1
 W=1e-6
 L=39e-6
-model=ppolyf_u_1k
+model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
-C {gf180mcu_fd_pr/ppolyf_u_1k.sym} 240 -280 0 0 {name=R2
+C {gf180mcu_fd_pr/ppolyf_u_1k_6p0.sym} 240 -280 0 0 {name=R2
 W=1e-6
 L=15.6e-6
-model=ppolyf_u_1k
+model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 750 -160 0 0 {name=C1
@@ -193,7 +193,7 @@ L=5e-6
 model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
-C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 450 -220 1 0 {name=C2
+C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 450 -220 3 1 {name=C2
 W=15e-6
 L=15e-6
 model=cap_mim_2f0fF
