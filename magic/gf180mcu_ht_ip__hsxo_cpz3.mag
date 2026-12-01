@@ -1,21 +1,21 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796146623
+timestamp 1796149175
 use cap_mim_2p0fF_XLMXKY  C1
 timestamp 1795822209
 transform 1 0 23074 0 1 8260
 box -1740 -10080 1740 10080
 use power_gating  power_gating_0
-timestamp 1796146623
+timestamp 1796148706
 transform 1 0 674 0 1 5894
-box -3340 -7714 5432 12446
+box -3171 -7714 5432 12446
 use schmitt_trigger_pullmid  schmitt_trigger_pullmid_0
 timestamp 1796087575
 transform 1 0 22814 0 1 1299
 box -672 -3517 6010 17439
 use vittoz_pierce_osc  vittoz_pierce_osc_0
-timestamp 1796084428
+timestamp 1796149175
 transform 1 0 6934 0 1 672
 box -1600 -4062 15052 18078
 << end >>
