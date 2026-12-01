@@ -98,7 +98,7 @@ C {devices/ipin.sym} 350 -420 0 0 {name=p15 lab=LO}
 C {devices/opin.sym} 400 -420 0 0 {name=p16 lab=LO_B}
 C {devices/opin.sym} 400 -390 0 0 {name=p17 lab=HI}
 C {devices/opin.sym} 400 -360 0 0 {name=p18 lab=HI_B}
-C {gf180mcu_fd_pr/pfet_05v0.sym} 670 -230 0 0 {name=M3
+C {gf180mcu_fd_pr/pfet_05v0.sym} 670 -230 2 1 {name=M3
 L=0.50u
 W=1u
 nf=1
@@ -126,7 +126,7 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcu_fd_pr/pfet_03v3.sym} 210 -230 0 0 {name=M1
+C {gf180mcu_fd_pr/pfet_03v3.sym} 210 -230 2 1 {name=M1
 L=0.28u
 W=1u
 nf=1
@@ -154,7 +154,7 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {gf180mcu_fd_pr/pfet_05v0.sym} 500 -230 0 1 {name=M5
+C {gf180mcu_fd_pr/pfet_05v0.sym} 500 -230 2 0 {name=M5
 L=0.50u
 W=1u
 nf=1
