@@ -122,13 +122,13 @@ spiceprefix=X
 m=6}
 C {gf180mcu_fd_pr/diode_pd2nw_06v0.sym} 1320 -750 2 0 {name=D1
 model=diode_pd2nw_06v0
-r_w=1u
-r_l=1u
+r_w=0.45u
+r_l=0.45u
 m=1}
 C {gf180mcu_fd_pr/diode_nd2ps_06v0.sym} 1320 -690 2 0 {name=D2
 model=diode_nd2ps_06v0
-r_w=1u
-r_l=1u
+r_w=0.45u
+r_l=0.45u
 m=1}
 C {devices/lab_pin.sym} 370 -490 0 0 {name=p39 sig_type=std_logic lab=IBIAS}
 C {devices/lab_pin.sym} 1240 -370 0 1 {name=p52 sig_type=std_logic lab=DOUT}

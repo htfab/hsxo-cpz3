@@ -1,17 +1,18 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796180831
+timestamp 1796402249
 << error_s >>
+rect 10126 9805 10665 11455
 rect 4301 3077 4399 3091
 use cap_mim_2p0fF_XLMXKY  C1
 timestamp 1795822209
 transform 1 0 23074 0 1 8260
 box -1740 -10080 1740 10080
 use power_gating  power_gating_0
-timestamp 1796180831
+timestamp 1796402249
 transform 1 0 674 0 1 5894
-box -3171 -7714 5432 12446
+box -3171 -8124 5432 12856
 use schmitt_trigger_pullmid  schmitt_trigger_pullmid_0
 timestamp 1796154202
 transform 1 0 22814 0 1 1299
