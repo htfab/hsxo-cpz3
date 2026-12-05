@@ -69,7 +69,7 @@ C {devices/lab_pin.sym} 800 -240 0 1 {name=p16 sig_type=std_logic lab=SG_DVDD}
 C {devices/lab_pin.sym} 800 -80 0 1 {name=p17 sig_type=std_logic lab=DVSS
 }
 C {devices/iopin.sym} 700 -680 0 0 {name=p18 lab=GUARD}
-C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 570 -140 1 0 {name=C1
+C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 570 -140 3 1 {name=C1
 W=15e-6
 L=15e-6
 model=cap_mim_2f0fF
