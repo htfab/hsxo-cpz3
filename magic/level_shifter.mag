@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796394662
+timestamp 1796431203
 << deepnwell >>
 rect -500 -500 1844 1932
 rect -106 -3446 1450 -1086
@@ -13,14 +13,15 @@ rect 367 -3063 977 -2863
 << metal2 >>
 rect 531 989 631 1326
 rect 713 989 813 1326
+<< metal3 >>
 rect 417 -1469 517 -109
 rect 827 -1469 927 -109
 use level_shifter_ad  level_shifter_ad_0
-timestamp 1796394076
+timestamp 1796431040
 transform 1 0 0 0 1 0
 box -27 -1469 1371 1541
 use level_shifter_dd  level_shifter_dd_0
-timestamp 1796394144
+timestamp 1796430577
 transform 1 0 0 0 1 0
 box 367 -3063 977 -109
 << labels >>
@@ -28,9 +29,9 @@ flabel metal1 -27 -109 1371 91 0 FreeSans 256 0 0 0 AVSS
 port 3 nsew
 flabel metal1 -27 1341 1371 1541 0 FreeSans 256 0 0 0 AVDD
 port 4 nsew
-flabel metal2 417 -1469 517 -109 0 FreeSans 256 0 0 0 LO
+flabel metal3 417 -1469 517 -109 0 FreeSans 256 0 0 0 LO
 port 5 nsew
-flabel metal2 827 -1469 927 -109 0 FreeSans 256 0 0 0 LO_B
+flabel metal3 827 -1469 927 -109 0 FreeSans 256 0 0 0 LO_B
 port 6 nsew
 flabel metal2 531 989 631 1326 0 FreeSans 256 0 0 0 HI_B
 port 8 nsew
