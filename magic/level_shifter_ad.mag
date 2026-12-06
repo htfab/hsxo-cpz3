@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796431040
+timestamp 1796596379
 << nwell >>
 rect 0 712 1344 1432
 << pwell >>
@@ -234,7 +234,7 @@ rect 417 -1469 517 -75
 rect 827 -75 1060 25
 rect 827 -1469 927 -75
 use pfet_05v0_9CET2W  M3
-timestamp 1795807767
+timestamp 1796596379
 transform 1 0 1010 0 1 1076
 box -314 -356 314 356
 use nfet_05v0_9J4S67  M4
@@ -242,7 +242,7 @@ timestamp 1795807767
 transform -1 0 1010 0 -1 356
 box -334 -356 334 356
 use pfet_05v0_9CET2W  M5
-timestamp 1795807767
+timestamp 1796596379
 transform -1 0 334 0 -1 1076
 box -314 -356 314 356
 use nfet_05v0_9J4S67  M6
@@ -262,4 +262,6 @@ flabel metal2 531 989 631 1326 0 FreeSans 256 0 0 0 HI_B
 port 8 nsew
 flabel metal2 713 989 813 1326 0 FreeSans 256 0 0 0 HI
 port 7 nsew
+<< properties >>
+string MASKHINTS_NPLUS 20 1314 1324 1432 20 838 138 1314 530 838 648 1314 20 830 648 838 696 838 814 1314 1206 838 1324 1314 696 830 1324 838 20 720 1324 830 218 488 450 502 894 488 1126 502 144 224 524 488 820 224 1200 488 218 210 450 224 894 210 1126 224
 << end >>

@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1795821010
+timestamp 1796596379
 << error_p >>
 rect -334 481 -323 527
 rect -140 481 -129 527
@@ -165,5 +165,6 @@ port 8 nsew
 string FIXED_BBOX -526 -550 526 550
 string gencell pfet_03v3
 string library gf180mcu
+string MASKHINTS_NPLUS -594 556 594 682 -594 -492 -468 556 468 -492 594 556 -594 -618 594 -492
 string parameters w 4.0 l 0.45 m 1 nf 4 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.28 wmin 0.22 class mosfet full_metal 1 viasrc 0 viadrn 0 viagate 0 viagb 0 viagr 0 viagl 0 viagt 0 doports 1 compatible {pfet_03v3 pfet_05v0 pfet_06v0}
 << end >>
