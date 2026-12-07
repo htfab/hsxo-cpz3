@@ -14,13 +14,13 @@ divy=5
 subdivy=1
 unity=1
 x1=1e-11
-x2=0.001136148
+x2=0.003
 divx=5
 subdivx=1
 xlabmag=1.0
 ylabmag=1.0
-node="x1.x1.aout
-x1.x1.ain
+node="x1.x1.x1.aout
+x1.x1.x1.ain
 dout
 xout"
 color="4 7 8 6"
@@ -28,7 +28,7 @@ dataset=-1
 unitx=1
 logx=0
 logy=0
-}
+smz0=50}
 N 350 40 350 60 {
 lab=XOUT}
 N 190 40 190 60 {
@@ -63,18 +63,17 @@ value=11p
 footprint=1206
 device="ceramic capacitor"}
 C {devices/lab_pin.sym} 190 140 0 0 {name=p5 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} 220 -250 0 1 {name=p4 sig_type=std_logic lab=DVDD}
-C {devices/lab_pin.sym} 280 -250 0 1 {name=p6 sig_type=std_logic lab=AVDD}
+C {devices/lab_pin.sym} 250 -250 0 0 {name=p4 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} 450 -130 0 1 {name=p9 sig_type=std_logic lab=DOUT}
 C {devices/lab_pin.sym} 350 140 0 1 {name=p3 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} 110 -170 0 0 {name=p7 sig_type=std_logic lab=DVDD}
+C {devices/lab_pin.sym} 110 -170 0 0 {name=p7 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} 110 -150 0 0 {name=p10 sig_type=std_logic lab=GND}
 C {devices/isource.sym} 70 -240 0 0 {name=I1 value=1u}
 C {devices/lab_pin.sym} 70 -270 0 0 {name=p23 sig_type=std_logic lab=AVDD}
 C {devices/code_shown.sym} -410 -240 0 0 {name=STIMULI only_toplevel=false value=".control
 set temp=25
 *save all
-save xout dout x1.x1.aout x1.x1.ain
+save xout dout x1.x1.x1.aout x1.x1.x1.ain
 tran 1n 3000u uic
 remzerovec
 write tb__gf180mcu_ht_ip__hsxo_cpz3.raw
@@ -84,12 +83,9 @@ C {devices/launcher.sym} -170 -30 0 0 {name=h5
 descr="load waves" 
 tclcommand="xschem raw_read $netlist_dir/tb__gf180mcu_ht_ip__hsxo_cpz3.raw tran"
 }
-C {devices/vsource.sym} -160 90 0 0 {name=V1 value=3.3 savecurrent=false}
-C {devices/lab_pin.sym} -160 120 0 0 {name=p11 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} -160 60 0 0 {name=p12 sig_type=std_logic lab=AVDD}
-C {devices/vsource.sym} -50 90 0 0 {name=V2 value=3.3 savecurrent=false}
+C {devices/vsource.sym} -50 90 0 0 {name=V1 value=3.3 savecurrent=false}
+C {devices/lab_pin.sym} -50 60 0 0 {name=p12 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} -50 120 0 0 {name=p13 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} -50 60 0 0 {name=p14 sig_type=std_logic lab=DVDD}
 C {crystal_model_p_res.sym} 270 40 3 0 {name=X2 f=12Meg Cm=20f Rm=15 C0=4p icLm=0m
 }
 C {devices/lab_pin.sym} 280 -50 0 0 {name=p15 sig_type=std_logic lab=GND}
@@ -107,7 +103,7 @@ value="
 .lib $::180MCU_MODELS/sm141064.ngspice diode_typical
 * .lib $::180MCU_MODELS/sm141064.ngspice res_statistical
 "}
-C {devices/lab_pin.sym} 340 -250 0 1 {name=p1 sig_type=std_logic lab=IOVDD}
-C {devices/vsource.sym} -270 90 0 0 {name=V3 value=5 savecurrent=false}
-C {devices/lab_pin.sym} -270 120 0 0 {name=p2 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} -270 60 0 0 {name=p8 sig_type=std_logic lab=IOVDD}
+C {devices/lab_pin.sym} 310 -250 0 1 {name=p1 sig_type=std_logic lab=IOVDD}
+C {devices/vsource.sym} -160 90 0 0 {name=V3 value=5 savecurrent=false}
+C {devices/lab_pin.sym} -160 120 0 0 {name=p2 sig_type=std_logic lab=GND}
+C {devices/lab_pin.sym} -160 60 0 0 {name=p8 sig_type=std_logic lab=IOVDD}
