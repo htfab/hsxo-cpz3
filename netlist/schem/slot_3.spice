@@ -1,0 +1,130 @@
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/slot_3.sch
+.subckt slot_3 s3_an[0] s3_an[1] vdd_3v3 vss_5v0 vdd_5v0 vss_3v3 analog_bus3 analog_bus2 analog_bus1 analog_bus0 vbias ibias0
++ ibias1 dig_out[11] dig_out[10] dig_out[9] dig_out[8] dig_out[7] dig_out[6] dig_out[5] dig_out[4] dig_out[3] dig_out[2] dig_out[1]
++ dig_out[0] dig_in[23] dig_in[22] dig_in[21] dig_in[20] dig_in[19] dig_in[18] dig_in[17] dig_in[16] dig_in[15] dig_in[14] dig_in[13]
++ dig_in[12] dig_in[11] dig_in[10] dig_in[9] dig_in[8] dig_in[7] dig_in[6] dig_in[5] dig_in[4] dig_in[3] dig_in[2] dig_in[1] dig_in[0] reset
++ enable clk
+*.PININFO s3_an[0:1]:B vss_5v0:B vdd_5v0:B vss_3v3:B vdd_3v3:B analog_bus3:B analog_bus2:B analog_bus1:B analog_bus0:B vbias:B
+*+ ibias1:B ibias0:B enable:I reset:I clk:I dig_in[23:0]:I dig_out[11:0]:O
+X1 s3_an[1] s3_an[0] dig_in[0] dig_in[1] dig_out[0] vdd_3v3 vdd_3v3 vss_3v3 vss_3v3 ibias0 vss_3v3 gf180mcu_ht_ip__hsxo_cpz3
+XR1[11] vss_3v3 dig_out[11] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[10] vss_3v3 dig_out[10] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[9] vss_3v3 dig_out[9] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[8] vss_3v3 dig_out[8] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[7] vss_3v3 dig_out[7] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[6] vss_3v3 dig_out[6] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[5] vss_3v3 dig_out[5] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[4] vss_3v3 dig_out[4] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[3] vss_3v3 dig_out[3] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[2] vss_3v3 dig_out[2] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+XR1[1] vss_3v3 dig_out[1] vss_3v3 ppolyf_u_1k r_width=1e-6 r_length=1e-6
+.ends
+
+* expanding   symbol:  gf180mcu_ht_ip__hsxo_cpz3.sym # of pins=11
+** sym_path: /home/htamas/git/hsxo-cpz3/xschem/gf180mcu_ht_ip__hsxo_cpz3.sym
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/gf180mcu_ht_ip__hsxo_cpz3.sch
+.subckt gf180mcu_ht_ip__hsxo_cpz3 XOUT XIN ENA STDBY DOUT AVDD DVDD AVSS DVSS IBIAS GUARD
+*.PININFO DVDD:B DVSS:B AVDD:B AVSS:B ENA:I STDBY:I XIN:I XOUT:O DOUT:O IBIAS:I GUARD:B
+x1 XOUT SG_AVDD EG_AVDD XIN EG_IBIAS AOUT AVSS vittoz_pierce_osc
+x2 SG_DVDD AIN DOUT DVSS schmitt_trigger_pullmid
+x3 DOUT SG_AVDD DVDD EG_IBIAS SG_DVDD AVDD IBIAS EG_AVDD ENA STDBY AVSS DVSS XIN power_gating
+XC1 AOUT AIN cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+.ends
+
+
+* expanding   symbol:  vittoz_pierce_osc.sym # of pins=7
+** sym_path: /home/htamas/git/hsxo-cpz3/xschem/vittoz_pierce_osc.sym
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/vittoz_pierce_osc.sch
+.subckt vittoz_pierce_osc XOUT SG_AVDD EG_AVDD XIN EG_IBIAS AOUT AVSS
+*.PININFO EG_AVDD:B AVSS:B SG_AVDD:B XIN:I EG_IBIAS:I XOUT:O AOUT:O
+Vmeas3 net6 XOUT 0
+.save i(vmeas3)
+Vmeas4 net7 net1 0
+.save i(vmeas4)
+Vmeas2 PBIAS net3 0
+.save i(vmeas2)
+Vmeas5 net8 AOUT 0
+.save i(vmeas5)
+Vmeas1 EG_IBIAS net4 0
+.save i(vmeas1)
+XR1 net2 net1 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=39e-6
+XR2 XIN XOUT AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=15.6e-6
+XC1 net1 AVSS cap_mim_2f0fF c_width=5e-6 c_length=5e-6
+XC2 XIN net2 cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC3 EG_AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC4 SG_AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC5 net2 AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC6 AOUT AVSS cap_mim_2f0fF c_width=5e-6 c_length=5e-6
+M1 net6 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=1024u nf=32
+M2 net7 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+M3 PBIAS PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+M4 net1 net2 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
+M5 XOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=32u nf=1
+M6 net3 net2 net5 AVSS nfet_05v0 L=0.60u W=1024u nf=32
+M7 net5 net4 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
+M8 net4 net4 AVSS AVSS nfet_05v0 L=0.60u W=8u nf=1
+M9 AOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=4u nf=1
+M10 net8 PBIAS SG_AVDD SG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+.ends
+
+
+* expanding   symbol:  schmitt_trigger_pullmid.sym # of pins=4
+** sym_path: /home/htamas/git/hsxo-cpz3/xschem/schmitt_trigger_pullmid.sym
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/schmitt_trigger_pullmid.sch
+.subckt schmitt_trigger_pullmid SG_DVDD AIN DOUT DVSS
+*.PININFO SG_DVDD:B DVSS:B AIN:I DOUT:O
+Vmeas6 AIN net1 0
+.save i(vmeas6)
+XC1 SG_DVDD DVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XR3 net1 MID DVSS ppolyf_u_1k r_width=1e-6 r_length=710e-6
+XR2 DVSS MID DVSS ppolyf_u_1k r_width=1e-6 r_length=88.7e-6
+XR1 MID SG_DVDD DVSS ppolyf_u_1k r_width=1e-6 r_length=88.7e-6
+M1 DOUT net1 DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+M2 DOUT net1 DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
+M3 DHT net1 SG_DVDD SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+M4 DLT net1 DVSS DVSS nfet_03v3 L=0.3u W=1u nf=1
+M5 DVSS DOUT DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+M6 SG_DVDD DOUT DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
+.ends
+
+
+* expanding   symbol:  power_gating.sym # of pins=13
+** sym_path: /home/htamas/git/hsxo-cpz3/xschem/power_gating.sym
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/power_gating.sch
+.subckt power_gating DOUT SG_AVDD DVDD EG_IBIAS SG_DVDD AVDD IBIAS EG_AVDD ENA STDBY AVSS DVSS XIN
+*.PININFO DVDD:B DVSS:B AVDD:B AVSS:B ENA:I STDBY:I DOUT:O IBIAS:I EG_AVDD:B SG_AVDD:B SG_DVDD:B EG_IBIAS:O XIN:I
+x3 AVDD ENA_B DVDD ENA ENA_H AVSS DVSS ENA_BH level_shifter
+x4 AVDD STDBY_B DVDD STDBY STDBY_H AVSS DVSS STDBY_BH level_shifter
+XC1 AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC2 DVDD DVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+D1 XIN AVDD diode_pd2nw_06v0 area='0.45u * 0.45u ' pj='2*0.45u + 2*0.45u '
+D2 AVSS XIN diode_nd2ps_06v0 area='0.45u * 0.45u ' pj='2*0.45u + 2*0.45u '
+Vmeas1 IBIAS net1 0
+.save i(vmeas1)
+Vmeas2 IBIAS net2 0
+.save i(vmeas2)
+M1 EG_AVDD ENA_BH AVDD AVDD pfet_05v0 L=0.50u W=64u nf=8
+M2 EG_AVDD ENA_BH AVSS AVSS nfet_05v0 L=0.70u W=64u nf=8
+M3 SG_AVDD STDBY_H AVDD AVDD pfet_05v0 L=0.50u W=64u nf=8
+M4 SG_AVDD STDBY_H AVSS AVSS nfet_05v0 L=0.70u W=64u nf=8
+M6 SG_DVDD STDBY DVDD DVDD pfet_03v3 L=0.45u W=16u nf=4
+M7 SG_DVDD STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
+M5 EG_IBIAS ENA_BH net1 AVDD pfet_05v0 L=0.50u W=64u nf=8
+M8 AVSS ENA_H net2 AVDD pfet_05v0 L=0.50u W=64u nf=8
+M9 DOUT STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
+.ends
+
+
+* expanding   symbol:  level_shifter.sym # of pins=8
+** sym_path: /home/htamas/git/hsxo-cpz3/xschem/level_shifter.sym
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/level_shifter.sch
+.subckt level_shifter AVDD LO_B DVDD LO HI AVSS DVSS HI_B
+*.PININFO DVDD:B DVSS:B AVDD:B AVSS:B LO:I LO_B:O HI:O HI_B:O
+M3 AVDD HI_B HI AVDD pfet_05v0 L=0.50u W=1u nf=1
+M4 HI LO_B AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
+M1 DVDD LO LO_B DVDD pfet_03v3 L=0.28u W=1u nf=1
+M2 LO_B LO DVSS DVSS nfet_03v3 L=0.28u W=1u nf=1
+M5 AVDD HI HI_B AVDD pfet_05v0 L=0.50u W=1u nf=1
+M6 HI_B LO AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
+.ends
+

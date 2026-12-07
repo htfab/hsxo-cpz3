@@ -1,0 +1,16 @@
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/schmitt_trigger_pullmid.sch
+.subckt schmitt_trigger_pullmid SG_DVDD AIN DOUT DVSS
+*.PININFO SG_DVDD:B DVSS:B AIN:I DOUT:O
+Vmeas6 AIN net1 0
+.save i(vmeas6)
+XC1 SG_DVDD DVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XR3 net1 MID DVSS ppolyf_u_1k r_width=1e-6 r_length=710e-6
+XR2 DVSS MID DVSS ppolyf_u_1k r_width=1e-6 r_length=88.7e-6
+XR1 MID SG_DVDD DVSS ppolyf_u_1k r_width=1e-6 r_length=88.7e-6
+XM1 DOUT net1 DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+XM2 DOUT net1 DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
+XM3 DHT net1 SG_DVDD SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+XM4 DLT net1 DVSS DVSS nfet_03v3 L=0.3u W=1u nf=1
+XM5 DVSS DOUT DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+XM6 SG_DVDD DOUT DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
+.ends

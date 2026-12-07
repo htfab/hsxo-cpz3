@@ -1,0 +1,32 @@
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/vittoz_pierce_osc.sch
+.subckt vittoz_pierce_osc XOUT SG_AVDD EG_AVDD XIN EG_IBIAS AOUT AVSS
+*.PININFO EG_AVDD:B AVSS:B SG_AVDD:B XIN:I EG_IBIAS:I XOUT:O AOUT:O
+Vmeas3 net6 XOUT 0
+.save i(vmeas3)
+Vmeas4 net7 net1 0
+.save i(vmeas4)
+Vmeas2 PBIAS net3 0
+.save i(vmeas2)
+Vmeas5 net8 AOUT 0
+.save i(vmeas5)
+Vmeas1 EG_IBIAS net4 0
+.save i(vmeas1)
+XR1 net2 net1 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=39e-6
+XR2 XIN XOUT AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=15.6e-6
+XC1 net1 AVSS cap_mim_2f0fF c_width=5e-6 c_length=5e-6
+XC2 XIN net2 cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC3 EG_AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC4 SG_AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC5 net2 AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
+XC6 AOUT AVSS cap_mim_2f0fF c_width=5e-6 c_length=5e-6
+XM1 net6 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=1024u nf=32
+XM2 net7 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+XM3 PBIAS PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+XM4 net1 net2 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
+XM5 XOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=32u nf=1
+XM6 net3 net2 net5 AVSS nfet_05v0 L=0.60u W=1024u nf=32
+XM7 net5 net4 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
+XM8 net4 net4 AVSS AVSS nfet_05v0 L=0.60u W=8u nf=1
+XM9 AOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=4u nf=1
+XM10 net8 PBIAS SG_AVDD SG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+.ends

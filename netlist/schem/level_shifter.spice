@@ -1,0 +1,10 @@
+** sch_path: /home/htamas/git/hsxo-cpz3/xschem/level_shifter.sch
+.subckt level_shifter AVDD LO_B DVDD LO HI AVSS DVSS HI_B
+*.PININFO DVDD:B DVSS:B AVDD:B AVSS:B LO:I LO_B:O HI:O HI_B:O
+XM3 AVDD HI_B HI AVDD pfet_05v0 L=0.50u W=1u nf=1
+XM4 HI LO_B AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
+XM1 DVDD LO LO_B DVDD pfet_03v3 L=0.28u W=1u nf=1
+XM2 LO_B LO DVSS DVSS nfet_03v3 L=0.28u W=1u nf=1
+XM5 AVDD HI HI_B AVDD pfet_05v0 L=0.50u W=1u nf=1
+XM6 HI_B LO AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
+.ends
