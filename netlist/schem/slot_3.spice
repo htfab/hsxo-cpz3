@@ -55,16 +55,16 @@ XC3 EG_AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
 XC4 SG_AVDD AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
 XC5 net2 AVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
 XC6 AOUT AVSS cap_mim_2f0fF c_width=5e-6 c_length=5e-6
-M1 net6 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=1024u nf=32
-M2 net7 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
-M3 PBIAS PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
-M4 net1 net2 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
-M5 XOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=32u nf=1
-M6 net3 net2 net5 AVSS nfet_05v0 L=0.60u W=1024u nf=32
-M7 net5 net4 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
-M8 net4 net4 AVSS AVSS nfet_05v0 L=0.60u W=8u nf=1
-M9 AOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=4u nf=1
-M10 net8 PBIAS SG_AVDD SG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+XM1 net6 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=1024u nf=32
+XM2 net7 PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+XM3 PBIAS PBIAS EG_AVDD EG_AVDD pfet_05v0 L=0.60u W=128u nf=4
+XM4 net1 net2 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
+XM5 XOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=32u nf=1
+XM6 net3 net2 net5 AVSS nfet_05v0 L=0.60u W=1024u nf=32
+XM7 net5 net4 AVSS AVSS nfet_05v0 L=0.60u W=128u nf=4
+XM8 net4 net4 AVSS AVSS nfet_05v0 L=0.60u W=8u nf=1
+XM9 AOUT XIN AVSS AVSS nfet_05v0 L=0.60u W=4u nf=1
+XM10 net8 PBIAS SG_AVDD SG_AVDD pfet_05v0 L=0.60u W=128u nf=4
 .ends
 
 
@@ -79,12 +79,12 @@ XC1 SG_DVDD DVSS cap_mim_2f0fF c_width=15e-6 c_length=15e-6 m=6
 XR3 net1 MID DVSS ppolyf_u_1k r_width=1e-6 r_length=710e-6
 XR2 DVSS MID DVSS ppolyf_u_1k r_width=1e-6 r_length=88.7e-6
 XR1 MID SG_DVDD DVSS ppolyf_u_1k r_width=1e-6 r_length=88.7e-6
-M1 DOUT net1 DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
-M2 DOUT net1 DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
-M3 DHT net1 SG_DVDD SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
-M4 DLT net1 DVSS DVSS nfet_03v3 L=0.3u W=1u nf=1
-M5 DVSS DOUT DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
-M6 SG_DVDD DOUT DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
+XM1 DOUT net1 DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+XM2 DOUT net1 DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
+XM3 DHT net1 SG_DVDD SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+XM4 DLT net1 DVSS DVSS nfet_03v3 L=0.3u W=1u nf=1
+XM5 DVSS DOUT DHT SG_DVDD pfet_03v3 L=0.45u W=1u nf=1
+XM6 SG_DVDD DOUT DLT DVSS nfet_03v3 L=0.3u W=1u nf=1
 .ends
 
 
@@ -103,15 +103,15 @@ Vmeas1 IBIAS net1 0
 .save i(vmeas1)
 Vmeas2 IBIAS net2 0
 .save i(vmeas2)
-M1 EG_AVDD ENA_BH AVDD AVDD pfet_05v0 L=0.50u W=64u nf=8
-M2 EG_AVDD ENA_BH AVSS AVSS nfet_05v0 L=0.70u W=64u nf=8
-M3 SG_AVDD STDBY_H AVDD AVDD pfet_05v0 L=0.50u W=64u nf=8
-M4 SG_AVDD STDBY_H AVSS AVSS nfet_05v0 L=0.70u W=64u nf=8
-M6 SG_DVDD STDBY DVDD DVDD pfet_03v3 L=0.45u W=16u nf=4
-M7 SG_DVDD STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
-M5 EG_IBIAS ENA_BH net1 AVDD pfet_05v0 L=0.50u W=64u nf=8
-M8 AVSS ENA_H net2 AVDD pfet_05v0 L=0.50u W=64u nf=8
-M9 DOUT STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
+XM1 EG_AVDD ENA_BH AVDD AVDD pfet_05v0 L=0.50u W=64u nf=8
+XM2 EG_AVDD ENA_BH AVSS AVSS nfet_05v0 L=0.70u W=64u nf=8
+XM3 SG_AVDD STDBY_H AVDD AVDD pfet_05v0 L=0.50u W=64u nf=8
+XM4 SG_AVDD STDBY_H AVSS AVSS nfet_05v0 L=0.70u W=64u nf=8
+XM6 SG_DVDD STDBY DVDD DVDD pfet_03v3 L=0.45u W=16u nf=4
+XM7 SG_DVDD STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
+XM5 EG_IBIAS ENA_BH net1 AVDD pfet_05v0 L=0.50u W=64u nf=8
+XM8 AVSS ENA_H net2 AVDD pfet_05v0 L=0.50u W=64u nf=8
+XM9 DOUT STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
 .ends
 
 
@@ -120,11 +120,11 @@ M9 DOUT STDBY DVSS DVSS nfet_03v3 L=0.3u W=16u nf=4
 ** sch_path: /home/htamas/git/hsxo-cpz3/xschem/level_shifter.sch
 .subckt level_shifter AVDD LO_B DVDD LO HI AVSS DVSS HI_B
 *.PININFO DVDD:B DVSS:B AVDD:B AVSS:B LO:I LO_B:O HI:O HI_B:O
-M3 AVDD HI_B HI AVDD pfet_05v0 L=0.50u W=1u nf=1
-M4 HI LO_B AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
-M1 DVDD LO LO_B DVDD pfet_03v3 L=0.28u W=1u nf=1
-M2 LO_B LO DVSS DVSS nfet_03v3 L=0.28u W=1u nf=1
-M5 AVDD HI HI_B AVDD pfet_05v0 L=0.50u W=1u nf=1
-M6 HI_B LO AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
+XM3 AVDD HI_B HI AVDD pfet_05v0 L=0.50u W=1u nf=1
+XM4 HI LO_B AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
+XM1 DVDD LO LO_B DVDD pfet_03v3 L=0.28u W=1u nf=1
+XM2 LO_B LO DVSS DVSS nfet_03v3 L=0.28u W=1u nf=1
+XM5 AVDD HI HI_B AVDD pfet_05v0 L=0.50u W=1u nf=1
+XM6 HI_B LO AVSS AVSS nfet_05v0 L=0.70u W=1u nf=1
 .ends
 
