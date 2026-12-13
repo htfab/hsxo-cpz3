@@ -69,7 +69,7 @@ C {devices/lab_pin.sym} 350 140 0 1 {name=p3 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 110 -170 0 0 {name=p7 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} 110 -150 0 0 {name=p10 sig_type=std_logic lab=GND}
 C {devices/isource.sym} 70 -240 0 0 {name=I1 value=1u}
-C {devices/lab_pin.sym} 70 -270 0 0 {name=p23 sig_type=std_logic lab=AVDD}
+C {devices/lab_pin.sym} 70 -270 0 0 {name=p23 sig_type=std_logic lab=VDD}
 C {devices/code_shown.sym} -410 -240 0 0 {name=STIMULI only_toplevel=false value=".control
 set temp=25
 *save all
@@ -79,7 +79,7 @@ remzerovec
 write tb__gf180mcu_ht_ip__hsxo_cpz3.raw
 .endc
 "}
-C {devices/launcher.sym} -170 -30 0 0 {name=h5
+C {devices/launcher.sym} -160 -270 0 0 {name=h5
 descr="load waves" 
 tclcommand="xschem raw_read $netlist_dir/tb__gf180mcu_ht_ip__hsxo_cpz3.raw tran"
 }
@@ -107,3 +107,7 @@ C {devices/lab_pin.sym} 310 -250 0 1 {name=p1 sig_type=std_logic lab=IOVDD}
 C {devices/vsource.sym} -160 90 0 0 {name=V3 value=5 savecurrent=false}
 C {devices/lab_pin.sym} -160 120 0 0 {name=p2 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} -160 60 0 0 {name=p8 sig_type=std_logic lab=IOVDD}
+C {devices/launcher.sym} -160 -230 0 0 {name=h1
+descr="unload waves" 
+tclcommand="xschem raw_clear"
+}
