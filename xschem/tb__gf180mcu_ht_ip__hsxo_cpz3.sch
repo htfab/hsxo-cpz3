@@ -74,6 +74,10 @@ C {devices/code_shown.sym} -410 -240 0 0 {name=STIMULI only_toplevel=false value
 set temp=25
 *save all
 save xout dout x1.x1.x1.aout x1.x1.x1.ain
++ x1.x1.x1.x2.mid
++ x1.x1.x1.x2.dht
++ x1.x1.x1.x2.dlt
++ x1.x1.x1.sg_dvdd
 tran 1n 3000u uic
 remzerovec
 write tb__gf180mcu_ht_ip__hsxo_cpz3.raw
