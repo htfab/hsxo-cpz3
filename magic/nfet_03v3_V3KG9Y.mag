@@ -1,0 +1,131 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1797212331
+<< pwell >>
+rect -280 -360 280 360
+<< nmos >>
+rect -30 -150 30 150
+<< ndiff >>
+rect -118 115 -30 150
+rect -118 -115 -105 115
+rect -59 -115 -30 115
+rect -118 -150 -30 -115
+rect 30 115 118 150
+rect 30 -115 59 115
+rect 105 -115 118 115
+rect 30 -150 118 -115
+<< ndiffc >>
+rect -105 -115 -59 115
+rect 59 -115 105 115
+<< psubdiff >>
+rect -256 323 256 336
+rect -256 277 -140 323
+rect 140 277 256 323
+rect -256 264 256 277
+rect -256 220 -184 264
+rect -256 -220 -243 220
+rect -197 -220 -184 220
+rect 184 220 256 264
+rect -256 -264 -184 -220
+rect 184 -220 197 220
+rect 243 -220 256 220
+rect 184 -264 256 -220
+rect -256 -277 256 -264
+rect -256 -323 -140 -277
+rect 140 -323 256 -277
+rect -256 -336 256 -323
+<< psubdiffcont >>
+rect -140 277 140 323
+rect -243 -220 -197 220
+rect 197 -220 243 220
+rect -140 -323 140 -277
+<< polysilicon >>
+rect -36 229 36 242
+rect -36 183 -23 229
+rect 23 183 36 229
+rect -36 170 36 183
+rect -30 150 30 170
+rect -30 -170 30 -150
+rect -36 -183 36 -170
+rect -36 -229 -23 -183
+rect 23 -229 36 -183
+rect -36 -242 36 -229
+<< polycontact >>
+rect -23 183 23 229
+rect -23 -229 23 -183
+<< metal1 >>
+rect -243 277 -140 323
+rect 140 277 243 323
+rect -243 220 -197 277
+rect -38 229 -26 231
+rect 26 229 38 231
+rect -51 179 -26 229
+rect 26 179 51 229
+rect -51 172 51 179
+rect 197 220 243 277
+rect -105 115 -59 126
+rect -105 -126 -59 -115
+rect 59 115 105 126
+rect 59 -126 105 -115
+rect -243 -277 -197 -220
+rect -51 -179 51 -172
+rect -51 -229 -26 -179
+rect 26 -229 51 -179
+rect -38 -231 -26 -229
+rect 26 -231 38 -229
+rect 197 -277 243 -220
+rect -243 -323 -140 -277
+rect 140 -323 243 -277
+<< via1 >>
+rect -26 229 26 231
+rect -26 183 -23 229
+rect -23 183 23 229
+rect 23 183 26 229
+rect -26 179 26 183
+rect -26 -183 26 -179
+rect -26 -229 -23 -183
+rect -23 -229 23 -183
+rect 23 -229 26 -183
+rect -26 -231 26 -229
+<< metal2 >>
+rect -28 234 28 244
+rect -51 178 -28 229
+rect 28 178 51 229
+rect -51 171 51 178
+rect -28 167 28 171
+rect -28 -171 28 -167
+rect -51 -178 51 -171
+rect -51 -229 -28 -178
+rect 28 -229 51 -178
+rect -28 -244 28 -234
+<< via2 >>
+rect -28 231 28 234
+rect -28 179 -26 231
+rect -26 179 26 231
+rect 26 179 28 231
+rect -28 178 28 179
+rect -28 -179 28 -178
+rect -28 -231 -26 -179
+rect -26 -231 26 -179
+rect 26 -231 28 -179
+rect -28 -234 28 -231
+<< metal3 >>
+rect -38 178 -28 234
+rect 28 178 38 234
+rect -28 -178 28 178
+rect -38 -234 -28 -178
+rect 28 -234 38 -178
+<< labels >>
+rlabel ndiffc -82 0 -82 0 0 D
+port 1 nsew
+rlabel ndiffc 82 0 82 0 0 S
+port 2 nsew
+rlabel polycontact 0 206 0 206 0 G
+port 3 nsew
+<< properties >>
+string FIXED_BBOX -220 -300 220 300
+string gencell nfet_03v3
+string library gf180mcu
+string parameters w 1.5 l 0.3 m 1 nf 1 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.28 wmin 0.22 class mosfet full_metal 1 viasrc 0 viadrn 0 viagate 0 viagb 0 viagr 0 viagl 0 viagt 0 doports 1 compatible {nfet_03v3 nfet_05v0 nfet_06v0 nfet_06v0_nvt}
+<< end >>
